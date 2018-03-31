@@ -1,0 +1,1 @@
+http://www.lifeisaseriousgame.com/design-thinking-pour-les-nuls/
